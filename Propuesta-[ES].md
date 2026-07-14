@@ -29,6 +29,8 @@ El juego no pretende enseñar únicamente comandos o herramientas, sino desarrol
 
 El nombre **noClick** representa la filosofía central del proyecto: los ataques más sofisticados no siempre dependen de que la víctima haga clic sobre un enlace. En muchos casos basta con aprovechar la confianza, una conversación, una mala configuración o una vulnerabilidad ya existente. El jugador comprende que la ciberseguridad no consiste únicamente en herramientas informáticas, sino también en comprender el comportamiento humano.
 
+<div style="page-break-after: always;"></div>
+
 ## 1.4 Identidad del Proyecto
 
 **Nombre y slogan:** *noClick: Zero clicks. Full access.*
@@ -55,6 +57,9 @@ El jugador no interpreta a un auditor ni a un hacker ético contratado. Interpre
 
 > "Es de vital importancia enseñar a los estudiantes a abordar los desafíos de seguridad con la mentalidad de un hacker para comprender las vulnerabilidades y asegurar los sistemas de manera preventiva".
 > — **Fuente:** [Ethical hacking skills development through the PentestHUB platform (pág. 105)](https://ceur-ws.org/Vol-3949/paper16.pdf)
+
+<div style="page-break-after: always;"></div>
+
 ## 1.6 Justificación del Enfoque de Simulación Ofensiva
 
 La ciberseguridad efectiva no se logra únicamente mediante listas de verificación o auditorías de cumplimiento; se logra entendiendo profundamente la lógica, las herramientas y la psicología del adversario. **noClick** adopta la metodología de **Red Team**, ampliamente reconocida por organismos internacionales, donde equipos autorizados simulan ataques reales contra sus propias organizaciones para identificar brechas que los procesos tradicionales no detectan.
@@ -73,6 +78,8 @@ Cada nivel funciona como una obra de teatro: el jugador interpreta el papel de u
 > — **Fuente:** [How to Educate an Organization in Working with Security Topics from a User Experience Perspective (pág. 211)](https://lup.lub.lu.se/student-papers/search/publication/9125333)
 
 Convertir el juego en una auditoría de seguridad —donde el jugador solo selecciona medidas correctivas— destruiría su objeto lúdico y su efectividad pedagógica. La ciberseguridad no se aprende leyendo listas de control; se aprende **experimentando el riesgo** en un entorno seguro. Así como un simulador de vuelo no enseña a pilotar leyendo manuales, sino volando (y estrellándose) en un entorno controlado, *noClick* enseña a defender **dejando que el jugador sienta cómo opera un atacante**.
+
+<div style="page-break-after: always;"></div>
 
 Esta metodología está validada por la práctica del Red Team: los mejores defensores son aquellos que han entrenado su mente en el lado ofensivo. El juego no reemplaza una auditoría; la **complementa**, formando profesionales que entienden el problema desde la raíz. El juego no promueve el delito, sino la **inteligencia situacional**, permitiendo que el aprendizaje ocurra de forma natural al eliminar el miedo al fallo.
 
@@ -127,6 +134,8 @@ El PMV incluye un único nivel completo que valida la viabilidad del concepto, l
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 ## 2.2 Alcance Deseable
 
 Expansión con **cuatro niveles adicionales** que introducen progresivamente conceptos más complejos, cada uno con su correspondiente demostración de ataque y recupero educativo.
@@ -148,6 +157,8 @@ Expansión con **cuatro niveles adicionales** que introducen progresivamente con
 **Recupero educativo:** Segmentación de red, Data Loss Prevention (DLP), monitoreo de puertos USB, biometría avanzada, políticas de zero trust.
 
 ---
+
+<div style="page-break-after: always;"></div>
 
 ## 2.3 Temas de Investigación
 
@@ -171,6 +182,8 @@ Durante el desarrollo del proyecto se investigarán los siguientes temas técnic
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 # 3. Integración de Materias
 
 ## 3.1 Programación Orientada a Objetos
@@ -192,6 +205,8 @@ La lógica del juego administrará el comportamiento del personaje, los eventos 
 
 > El diagrama UML detallado será elaborado durante la etapa de diseño del proyecto.
 
+<div style="page-break-after: always;"></div>
+
 ## 3.2 Bases de Datos
 
 **Motor:** SQLite (local, archivo `.db`)  
@@ -211,6 +226,8 @@ La base de datos SQLite se ejecutará localmente junto al videojuego, sin requer
 | **Configuracion** | `id` (PK), `jugador_id` (FK), `volumen` (0-100), `subtitulos` (0/1), `notificaciones` (0/1), `dificultad` ('facil'/'normal'/'dificil') | Preferencias del jugador. Se carga al iniciar sesión. Se guarda al cambiar cualquier opción. |
 | **Historial** | `id` (PK), `jugador_id` (FK), `evento`, `detalle`, `fecha_hora`, `nivel_relacionado` (NULL si global) | Registro de eventos relevantes. Se carga solo para mostrar historial. Se guarda al ocurrir cada evento. |
 | **Conceptos** | `id` (PK), `jugador_id` (FK), `concepto_id`, `descubierto` (0/1), `nivel_descubrimiento`, `fecha_descubrimiento` | Glosario educativo personal. Se carga al iniciar sesión. Se guarda al descubrir un nuevo concepto. |
+
+<div style="page-break-after: always;"></div>
 
 ### 3.2.2 Operaciones CRUD
 
@@ -260,6 +277,8 @@ Identificación de actores y casos de uso, análisis de requisitos, modelado del
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 # 4. Descripción del Videojuego
 
 ## 4.1 Desarrollo de una Partida
@@ -289,10 +308,12 @@ Al completar el nivel, recibe una evaluación con puntuación, estadísticas, co
 | Pwn Plug | 4 | Planta de dispositivo |
 | USB Rubber Ducky | 5 | Extracción de datos |
 
-### 4.2.2 Sistema de pistas 
+<div style="page-break-after: always;"></div>
+
+### 4.2.2 Sistema de pistas
 3 niveles progresivos (general → herramienta → solución paso a paso) con penalización leve en puntuación.
 
-### Victoria y derrota
+### 4.2.3 Victoria y derrota
 **Victoria:**
 
 Cada misión posee objetivos principales y secundarios.
@@ -310,7 +331,7 @@ El jugador podrá fracasar si:
 - Agota oportunidades críticas.
 - Activa medidas de seguridad.
 
-### 4.2.3 Exploración
+### 4.2.4 Exploración
 
 Los escenarios podrán recorrerse libremente en vista cenital.
 
@@ -318,12 +339,11 @@ La información relevante no siempre estará marcada explícitamente.
 
 El jugador deberá observar comportamientos y relacionar pistas.
 
-### 4.2.4 Toma de decisiones
+### 4.2.5 Toma de decisiones
 
 Algunas acciones tendrán consecuencias.
 
 Elegir un camino podrá facilitar o dificultar el resto de la misión.
-
 
 ## 4.3 Dinámicas y Curva de Dificultad
 
@@ -336,6 +356,8 @@ Elegir un camino podrá facilitar o dificultar el resto de la misión.
 | Datacenter | Exfiltración de datos en infraestructura crítica. | Alta |
 
 **Tiempo estimado total:** 75-95 minutos.
+
+<div style="page-break-after: always;"></div>
 
 ## 4.4 Controles
 
@@ -352,6 +374,8 @@ El personaje podrá desplazarse libremente por el escenario en vista cenital uti
 
 **Accesibilidad:** Subtítulos y recordatorios en pantalla.
 
+<div style="page-break-after: always;"></div>
+
 ## 4.5 Bocetos
 
 A continuación se presentan wireframes conceptuales de los elementos visuales principales:
@@ -367,6 +391,8 @@ Fondo con animación de espectro de frecuencia y nodos de red. Opciones en forma
 > CRÉDITOS
 > SALIR
 ```
+
+<div style="page-break-after: always;"></div>
 
 ### 4.5.2 Mapa de Niveles
 Vista aérea de una ciudad con edificios temáticos que representan cada nivel. Los niveles completados aparecen en verde, disponibles en azul y bloqueados en gris. Conexiones entre niveles que indican la progresión.
@@ -389,6 +415,8 @@ Pantalla táctil simulada. Secciones:
 - Pistas (3 niveles) 
 - Escáner (credenciales, código de barras, patentes)
 - Cámara (visor con botón de captura)
+
+<div style="page-break-after: always;"></div>
 
 ### 4.5.6 Dispositivo SDR
 ![sdr-device](https://github.com/GonzaStd/noClick/blob/main/.github/images/sdr-device.png?raw=true)
@@ -443,6 +471,8 @@ Al tratarse de un proyecto individual, todas las tareas de investigación, dise�
 
 **Duración total estimada:** 19 semanas (aproximadamente 5 meses).
 
+<div style="page-break-after: always;"></div>
+
 ## 5.3 Control de Versiones
 
 **Git + GitHub** con flujo Git Flow simplificado:
@@ -453,22 +483,6 @@ Al tratarse de un proyecto individual, todas las tareas de investigación, dise�
 
 **Conventional Commits:** `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`.
 
-**Estructura del repositorio:**
-```
-/noClick
-├── .gitignore
-├── README.md
-├── LICENSE
-├── build.gradle
-├── /src
-│   ├── /main
-│   │   ├── /java
-│   │   └── /resources
-│   └── /test
-├── /docs
-└── /assets
-```
-
 ## 5.4 Gestión con Notion
 
 **Estructura:** Dashboard, Roadmap, Sprint actual, Backlog, Documentación técnica, Diseño, Notas de investigación, Pruebas.
@@ -476,6 +490,8 @@ Al tratarse de un proyecto individual, todas las tareas de investigación, dise�
 **Estados de tareas:** Backlog → Priorizada → En progreso → En revisión → Completada → Bloqueada.
 
 ---
+
+<div style="page-break-after: always;"></div>
 
 # 6. Inspiración
 
@@ -502,6 +518,8 @@ El desarrollo de **noClick** encuentra su principal fuente de inspiración en el
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 # 7. Aportes
 
 ## 7.1 Realismo Técnico
@@ -523,6 +541,8 @@ En futuras versiones podría utilizarse una distribución GNU/Linux real ejecut�
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 # 8. Conclusión
 
 **noClick** propone un enfoque innovador para el aprendizaje de ciberseguridad mediante un videojuego que combina entretenimiento y rigor técnico. El proyecto integra las cuatro materias del ciclo lectivo y promueve la investigación autónoma de herramientas y tecnologías.
@@ -534,6 +554,8 @@ La inspiración en **Darknet Diaries** asegura que cada nivel esté anclado en h
 El resultado esperado es un videojuego educativo funcional, entretenido y riguroso, que permita a los jugadores desarrollar una forma de pensar basada en el análisis, la observación y la resolución de problemas en ciberseguridad.
 
 ---
+
+<div style="page-break-after: always;"></div>
 
 # 9. Aprobación
 
