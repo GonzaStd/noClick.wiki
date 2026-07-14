@@ -1,3 +1,16 @@
+# **noClick**
+
+## ***“Zero clicks. Full access.”***
+
+Asignaturas: Programación Orientada a Objetos, Bases de Datos, Proyecto Informático y Análisis de Sistemas  
+Docentes: Pablo Jasinski, Gonzalo Ledesma y Emiliano Dorsi  
+Alumno: Gonzalo Vattino  
+Curso y División: 5º 2  
+Ciclo lectivo: 2026
+
+<div style="page-break-after: always;"></div>
+
+
 # 1. Introducción
 
 La ciberseguridad suele enseñarse mediante documentación, laboratorios aislados o plataformas de desafíos técnicos. Aunque estos enfoques permiten aprender herramientas y conceptos, muchas veces dejan de lado el contexto en el que realmente se producen los ataques y la forma en que distintas disciplinas interactúan.
