@@ -21,7 +21,7 @@ El proyecto busca combinar entretenimiento y aprendizaje, permitiendo que el jug
 
 ## 1.1 Objetivo General
 
-Desarrollar un videojuego educativo en 2D con perspectiva top-down (vista desde arriba) para PC que permita aprender conceptos reales de ciberseguridad mediante desafíos interactivos.
+Desarrollar un videojuego educativo en 2D con perspectiva cenital (vista desde arriba) para PC que permita aprender conceptos reales de ciberseguridad mediante desafíos interactivos.
 
 El proyecto busca:
 
@@ -119,7 +119,7 @@ El PMV incluye un único nivel completo que valida la viabilidad del concepto, l
 
 ### 2.1.1 Nivel 1: Parking
 
-**Demostración (ataque simulado):** Acceder a información dentro de un automóvil mediante un dispositivo SDR (*Software Defined Radio*). El jugador recorre el estacionamiento en vista top-down, identifica el vehículo objetivo, espera que el dueño se acerque y ejecuta un ataque de Jamming o Replay en el momento adecuado.
+**Demostración (ataque simulado):** Acceder a información dentro de un automóvil mediante un dispositivo SDR (*Software Defined Radio*). El jugador recorre el estacionamiento en vista cenital, identifica el vehículo objetivo, espera que el dueño se acerque y ejecuta un ataque de Jamming o Replay en el momento adecuado. Una vez dentro, busca y fotografía una carpeta con información empresarial como prueba de concepto de la vulnerabilidad.
 
 **Conceptos que enseña:** Radiofrecuencias (313/315/433 MHz), Rolling Code, Jamming vs Replay, acceso físico en ciberseguridad.
 
@@ -135,7 +135,7 @@ El PMV incluye un único nivel completo que valida la viabilidad del concepto, l
 - **Dispositivo móvil:** Universal en todos los niveles. Permite consultar misión, pistas, escanear y fotografiar.
 - **Dispositivo SDR:** Permite ajustar frecuencia (313/315/433 MHz), seleccionar ataque (Jamming/Replay) y visualizar espectro simplificado.
 
-**Interfaz y experiencia:** Vista top-down del estacionamiento. Dispositivo móvil con pantalla táctil simulada. SDR con interfaz técnica simplificada. Retroalimentación visual y textual. Puntos de control automáticos.
+**Interfaz y experiencia:** Vista cenital del estacionamiento. Dispositivo móvil con pantalla táctil simulada. SDR con interfaz técnica simplificada. Retroalimentación visual y textual. Puntos de control automáticos.
 
 **Condiciones de victoria/derrota:** Victoria al obtener la carpeta y escapar. Derrota si se elige frecuencia incorrecta, se falla el timing o se activa una alarma.
 
@@ -298,7 +298,7 @@ Identificación de actores y casos de uso, análisis de requisitos, modelado del
 
 Una partida comienza con la selección de una misión desde el mapa de niveles. Luego el jugador recibe un briefing que explica el objetivo y el contexto de la misión.
 
-El jugador debe explorar el escenario en vista top-down, observar el entorno e identificar elementos clave (vehículos, NPCs, accesos, objetos). Recolecta información mediante el dispositivo móvil (escaneo, fotografías) y utiliza las herramientas disponibles según el nivel (SDR, terminal, clonador RFID, etc.).
+El jugador debe explorar el escenario en vista cenital, observar el entorno e identificar elementos clave (vehículos, NPCs, accesos, objetos). Recolecta información mediante el dispositivo móvil (escaneo, fotografías) y utiliza las herramientas disponibles según el nivel (SDR, terminal, clonador RFID, etc.).
 
 Debe resolver el desafío principal del nivel ejecutando el ataque simulado en el momento adecuado. Finalmente, debe escapar del escenario sin ser detectado.
 
@@ -306,7 +306,7 @@ Al completar el nivel, recibe una evaluación con puntuación, estadísticas, co
 
 ## 4.2 Mecánicas Generales
 
-**Mecánicas recurrentes:** Movimiento y exploración en vista top-down, observación y reconocimiento, interacción con objetos y NPCs, uso de herramientas, ejecución de ataques simulados, retroalimentación educativa.
+**Mecánicas recurrentes:** Movimiento y exploración en vista cenital, observación y reconocimiento, interacción con objetos y NPCs, uso de herramientas, ejecución de ataques simulados, retroalimentación educativa.
 
 ### 4.2.1 Sistema de herramientas (barra tipo Minecraft)
 
@@ -346,7 +346,7 @@ El jugador podrá fracasar si:
 
 ### 4.2.4 Exploración
 
-Los escenarios podrán recorrerse libremente en vista top-down.
+Los escenarios podrán recorrerse libremente en vista cenital.
 
 La información relevante no siempre estará marcada explícitamente.
 
@@ -374,7 +374,7 @@ Elegir un camino podrá facilitar o dificultar el resto de la misión.
 
 ## 4.4 Controles
 
-El personaje podrá desplazarse libremente por el escenario en vista top-down utilizando teclado y realizará las interacciones mediante teclado y mouse.
+El personaje podrá desplazarse libremente por el escenario en vista cenital utilizando teclado y realizará las interacciones mediante teclado y mouse.
 
 | Acción | PC |
 | :--- | :--- |
@@ -420,7 +420,7 @@ Vista aérea de una ciudad con edificios temáticos que representan cada nivel. 
 - **Centro:** Retroalimentación (pop-ups de éxito/fracaso)
 
 ### 4.5.4 Nivel Parking
-Vista top-down del estacionamiento con vehículos, NPCs, pilares y zonas de sombra. El jugador aparece como un personaje con mochila y un dispositivo en la misma.
+Vista cenital del estacionamiento con vehículos, NPCs, pilares y zonas de sombra. El jugador aparece como un personaje con mochila y un dispositivo en la misma.
 
 ### 4.5.5 Dispositivo Móvil
 Pantalla táctil simulada. Secciones: 
