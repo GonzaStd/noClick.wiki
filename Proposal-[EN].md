@@ -8,7 +8,7 @@ The project seeks to combine entertainment and learning, allowing the player to 
 
 ## 1.1 General Objective
 
-To develop a 2D educational video game with a top-down perspective (overhead view) for PC that allows learning real cybersecurity concepts through interactive challenges.
+To develop a 2D educational video game with a top-down perspective (top-down view) for PC that allows learning real cybersecurity concepts through interactive challenges.
 
 The project aims to:
 
