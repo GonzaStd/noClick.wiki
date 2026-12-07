@@ -3,7 +3,7 @@
 ## ***“Zero clicks. Full access.”***
 
 Asignaturas: Programación Orientada a Objetos, Bases de Datos, Proyecto Informático y Análisis de Sistemas  
-Docente: Pablo Jasinski 
+Docente: Pablo Jasinski
 Alumno: Gonzalo Vattino  
 Curso y División: 5º 2  
 Ciclo lectivo: 2026
